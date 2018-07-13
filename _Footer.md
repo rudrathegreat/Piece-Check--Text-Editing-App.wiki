@@ -1,6 +1,7 @@
-### Dying Questions Answered Here
+                                                   ### Dying Questions Answered Here
 ```Python
 
-print('Python only!')
+                                                        print('Python only!')
 
 ```
+----------------------------------------------------------------------------------------------------------------------------
